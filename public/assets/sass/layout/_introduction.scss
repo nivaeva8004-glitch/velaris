@@ -1,0 +1,75 @@
+.home-baner{
+    position: relative;
+    .baner-area{
+        .baner-img{
+            img{
+                width: 80%;
+            }
+        }
+    }
+    .baner-element{
+        position: absolute;
+        top: -100px;
+        left: 360px;
+        width: 1250px;
+        z-index: -9;
+        @media only screen and (max-width: 1600px) {
+            left: 240px;
+            top: 0px;
+            width: 900px;
+          }
+          @media only screen and (max-width: 1165px) {
+            left: 200px;
+            top: 0px;
+            width: 700px;
+          }
+          @media only screen and (max-width: 991px) {
+            left: 150px;
+            top: 100px;
+            width: 500px;
+          }
+          @media only screen and (max-width: 665px) {
+            left: 100px;
+            top: 130px;
+            width: 400px;
+          }
+          @media only screen and (max-width: 520px) {
+            left: 100px;
+            top: 130px;
+            width: 300px;
+          }
+          @media only screen and (max-width: 425px) {
+            left: 0px;
+            top: 130px;
+            width: 300px;
+          }
+        }
+}
+.about-baner{
+    .bg-img{
+        position: relative;
+        .content{
+            position: absolute;
+            top: 40%;
+            left: 10%;
+        }
+        img{
+            width: 100%;
+            border-radius: 20px;
+        }
+    }
+}
+.service-baner{
+    .bg-img{
+        position: relative;
+        .content{
+            position: absolute;
+            top: 40%;
+            left: 10%;
+        }
+        img{
+            width: 100%;
+            border-radius: 20px;
+        }
+    }
+}

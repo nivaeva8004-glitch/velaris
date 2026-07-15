@@ -1,0 +1,204 @@
+.rtl{
+    direction: rtl;
+    .buy-form {
+        .buy-button{
+            margin-left: 5px;
+         }
+         .sell-button {
+            margin-right: 5px;
+         }
+    }
+    .buy-form .form-group .currency{
+        left: 0px;
+        right: auto;
+        border-radius: 15px 0px 0px 15px;
+    }
+    .buy-form .form-group input{
+        padding-left: 112px;
+        @media only screen and (max-width: 570px) {
+            padding-left: 80px;
+          }
+    }
+    .content-item{
+        .content-pera {
+            padding-right: 10px;
+        }
+    }
+    .footer-social li + li{
+        margin-right: 20px;
+        margin-left: 0px;
+    }
+    .service-system .item-seral .right-side{
+        padding-right: 20px;
+        padding-left: 0px;
+    }
+    .header-bottom-area .navbar-collapse .main-menu li:last-child{
+        padding-right: 40px;
+    }
+    .location-content{
+        padding-right: 20px;
+        padding-left: 0px;
+        .contact-containt{
+            padding-right: 15px;
+            padding-left: 0px;
+        }
+    }
+    .account-form{
+        .show-pass{
+            left: 30px;
+            right: auto;
+        }
+    }
+    .account .account-wrapper .account-form input{
+        padding-left: 43px;
+    }
+    .custom-check-group label::before{
+        margin-left: 10px;
+    }
+    .custom-check-group input:checked + label::after{
+        right: 14px;
+        top: 9px;
+    }
+    .sidebar{
+        right: 0;
+        @media only screen and (max-width: 1199px){
+            right: -300px;
+        }
+    }
+    .sidebar.active{
+        @media only screen and (max-width: 1199px){
+            right: 0px;
+        }
+    }
+    .body-wrapper{
+        padding-right: 285px;
+        padding-left: 20px;
+        @media only screen and (max-width: 1199px){
+            padding-right: 15px;
+        }
+    }
+    .body-wrapper.active{
+        padding-right: 85px;
+        padding-left: 10px;
+    }
+    .navbar-wrapper{
+        margin-right: 250px;
+        margin-left: 0px;
+        @media only screen and (max-width: 1199px){
+            margin-right: 0;
+        }
+    }
+    .navbar-wrapper.active{
+        margin-right: 85px;
+    }
+    .navbar-wrapper.active{
+        @media only screen and (max-width: 1199px){
+            margin-right: 65px;
+        }
+    }
+    .notification-wrapper{
+        left: 0;
+        right: auto;  
+    }
+    .notification-wrapper .notification-list li .content{
+        padding-right: 10px;
+    }
+    .dashboard-list-user-wrapper .dashboard-list-user-content{
+        padding-right: 20px;
+    }
+    .sidebar-menu .sidebar-menu-item a .menu-icon{
+        margin-left: 10px;
+        margin-right: 0px;
+    }
+    .preview-list-user-wrapper .preview-list-user-content{
+        padding-right: 20px;
+        padding-left: 0px;
+        @media only screen and (max-width: 575px) {
+            padding-right: 8px;
+          }
+    }
+    .form-group .currency{
+        left: 0px;
+        right: auto;
+        border-radius: 15px 0px 0px 15px;
+    }
+    .support-profile-wrapper{
+        @media only screen and (max-width: 991px){
+            left: -600px;
+        }
+    }
+    .support-profile-wrapper.active{
+        left: 0;
+        right: auto;
+    }
+    .card-header-user-area .card-header-user-content{
+        padding-right: 15px;
+        padding-left: 0px;
+    }
+    .form-group .show-password{
+        left: 34px;
+        right: auto;
+    }
+    .form-group input{
+        padding-left: 45px;
+    }
+    .modal-header .btn-close{
+        margin: 0;
+    }
+    .navbar-expand-lg .navbar-toggler{
+        margin-right: auto !important;
+        margin-left: 0 !important;
+    }
+    .header-bottom-area .navbar-collapse .main-menu{
+        margin-right: auto !important;
+    }
+    i{
+        display: contents;
+    }
+    .single-popular-item .popular-item-content{
+        padding-right: 20px;
+        padding-left: 0px;
+    }
+    .blog-tag-wrapper .blog-footer-tag li + li{
+        margin-right: 10px;
+        margin-right: 0px;
+    }
+    .blog-list li::before{
+        right: 0px;
+        left: auto;
+    }
+    .blog-list li{
+        padding-right: 35px;
+        padding-left: 0px;
+    }
+    .buy-form .form-group input{
+        padding-left: 112px;
+        padding-right: 15px;
+      }
+      .form-group{
+        .currency-select{
+            padding-left: 112px;
+            padding-right: 15px;
+        }
+      }
+      .support-card-wrapper .card-header{
+        border-radius: 0px;
+      }
+      .transfer-from .charges{
+        padding-right: 25px;
+        padding-left: 0px;
+      }
+      .blog-tag-wrapper span{
+        margin-left: 10px;
+        margin-right: 0px;
+      }
+      .blog-tag-wrapper .blog-footer-tag li{
+        margin: 5px;
+      }
+      .testimonial-section{
+        direction: ltr !important;
+      }
+      .brand-slider{
+        direction: ltr !important;
+      }
+}

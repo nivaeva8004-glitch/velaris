@@ -1,26 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #020b09;
+  --foreground: #f3f4f6;
+  --card-bg: rgba(6, 20, 18, 0.45);
+  --card-border: rgba(41, 225, 183, 0.12);
+  --primary: #29e1b7;
+  --primary-hover: #1cd4aa;
+  --secondary: #10b981;
+  --muted: #6b7280;
+  --glow-color: rgba(41, 225, 183, 0.35);
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary-neon: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --font-sans: 'Outfit', sans-serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Floating background mesh animations */
+.bg-mesh-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 0;
+  animation: float-mesh 12s infinite alternate ease-in-out;
+}
+
+@keyframes float-mesh {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(40px, -50px) scale(1.1);
+  }
+  100% {
+    transform: translate(-30px, 30px) scale(0.95);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020b09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(41, 225, 183, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(41, 225, 183, 0.35);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(6, 20, 18, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(41, 225, 183, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 8, 6, 0.4);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(6, 20, 18, 0.55);
+  border-color: rgba(41, 225, 183, 0.22);
+  box-shadow: 0 12px 40px 0 rgba(41, 225, 183, 0.08);
+  transform: translateY(-2px);
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(41, 225, 183, 0.25);
+}
+
+.neon-border {
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 12px rgba(41, 225, 183, 0.15);
+}
+
+/* Custom Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(41, 225, 183, 0.08) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+}
+
+@keyframes float-badge-left {
+  0% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(-20px) rotate(-1deg); }
+  100% { transform: translateY(0px) rotate(-3deg); }
+}
+
+@keyframes float-badge-right {
+  0% { transform: translateY(0px) rotate(4deg); }
+  50% { transform: translateY(-16px) rotate(6deg); }
+  100% { transform: translateY(0px) rotate(4deg); }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-150%) skewX(-15deg); }
+  100% { transform: translateX(150%) skewX(-15deg); }
+}
+
+.animate-float-left {
+  animation: float-badge-left 6s ease-in-out infinite;
+}
+
+.animate-float-right {
+  animation: float-badge-right 5s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.25), transparent);
+  animation: shimmer 3s infinite;
 }
